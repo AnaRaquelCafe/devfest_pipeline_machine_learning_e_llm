@@ -57,7 +57,7 @@ Nossa jornada contempla:
 
 📓 **Notebook da Parte 1:**
 
-[Pipeline de Machine Learning Clássico](Parte_1_pipeline_machine_learning_classica.ipynb)
+[Pipeline de Machine Learning Clássico](Parte_1_pipeline_machine_learning_classica_com_llm.ipynb)
 
 ### 🤖 Parte 2 — Machine Learning + LLMs
 
